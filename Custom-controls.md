@@ -79,3 +79,10 @@ and the final code looks like this:
 @FindBy(id = "submit")
 private Button button;
 ```
+
+Remember to use Metalloid's Page Factory!
+```
+public MyPageObject(WebDriver driver) {
+    PageFactory.init(driver, this);
+}
+```
