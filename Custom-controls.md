@@ -66,6 +66,8 @@ public class Button extends Control {
 The 2-argument constructor is required for the `WebDriver` to be able to find the `WebElement` and encapsulate it into the `Button.class`.
 The 3-argument constructor is used when you search for `List<Button>` which is a list of your custom class. 
 
+The constructors are invoked internally by `PageFactory.init()` method. You do not have to call them directly in any way. Using `Java Reflection API`, `MetalloidControlDecorator.class` creates an instance of an object and updates the value in your `PageObject` based on `@FindBy` annotation.
+
 Now, we have a custom `Button.class`. How do we add it to our Page Object?
 
 It's very simple. We need to import metalloid's `@FindBy` annotation and the Button implementation
